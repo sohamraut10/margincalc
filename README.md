@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# margincalc.in
 
-## Getting Started
+**India's first AI-powered F&O tax & P&L intelligence platform.**
 
-First, run the development server:
+Free, hyper-accurate calculators for STT, brokerage, turnover, advance tax — with AI tax planning on top.
+
+## Features
+
+- **F&O Full Charges & Net P&L Calculator** — Every charge broken down (STT, brokerage, GST, stamp, etc.)
+- **STT Calculator** — Accurate buy/sell/exercise rates
+- **Turnover + CSV Upload** — Detects tax audit risk (₹1Cr+)
+- **Advance Tax Estimator**
+- **Loss Set-off Tool**
+- **Gemini AI Tax Planner** — Personalized advice (requires GEMINI_API_KEY)
+- **Razorpay Payment buttons** for subscriptions/reports
+- Lively, modern UI with animations
+
+## Quick Start
 
 ```bash
+cd margincalc
+cp .env.example .env.local
+# Add your GEMINI_API_KEY to .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 (or 3001 if port taken)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```env
+GEMINI_API_KEY=your-gemini-key
+```
 
-## Learn More
+Get a free key: https://aistudio.google.com/app/apikey
 
-To learn more about Next.js, take a look at the following resources:
+## Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Next.js 16 + TypeScript + Tailwind
+- Framer Motion
+- Gemini 1.5 Flash for AI
+- Razorpay for payments
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Why this wins
 
-## Deploy on Vercel
+350k+ monthly searches for F&O tax/charges keywords. Weak existing tools. Strong SEO flywheel.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built for Indian retail F&O traders who get surprise tax bills every March.
